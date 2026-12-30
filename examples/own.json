@@ -1,0 +1,8 @@
+{
+  "source": "where these prices come from",
+  "currency": "GEL",
+  "items": [
+    { "name": "ვერცხლის ბეჭედი", "price": 120 },
+    { "name": "Black wallet", "price": 95, "material": "leather" }
+  ]
+}

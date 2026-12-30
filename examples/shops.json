@@ -1,0 +1,8 @@
+{
+  "shops": [
+    { "name": "Shop on WooCommerce", "url": "https://example.com/" },
+    { "name": "Shop on Shopify", "url": "https://example.org/", "type": "shopify", "currency": "GEL", "material": "leather" },
+    { "name": "Plain pages", "url": "https://example.net/products", "more": ["https://example.net/rings"], "product": "product/\\d+$", "sign": "n" },
+    { "name": "Not now", "url": "https://example.edu/", "off": true }
+  ]
+}
